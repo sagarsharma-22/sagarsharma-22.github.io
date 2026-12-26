@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SAGAR — Loading</title>
+    <script>
+      // GitHub Pages SPA fallback: remember the deep link, then return to the app root.
+      try {
+        sessionStorage.setItem('sagar_redirect', location.pathname + location.search + location.hash)
+      } catch (e) {}
+      location.replace('/')
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to SAGAR…</p>
+  </body>
+</html>
